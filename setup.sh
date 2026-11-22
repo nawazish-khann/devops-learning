@@ -12,6 +12,7 @@ echo "Writing web page..."
 cat > /var/www/html/index.html <<HTML
 <h1>Hello! Ye Nawazish ka DevOps server hai</h1>
 <p>Server: $(hostname)</p>
+<p>Private IP: $(hostname -I)</p>
 <p>Deployed at: $(date)</p>
 HTML
 
