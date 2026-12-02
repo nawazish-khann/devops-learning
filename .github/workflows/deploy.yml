@@ -16,4 +16,6 @@ jobs:
             docker build -t myimage .
             docker rm -f web
             docker run -d -p 80:80 --name web myimage
+            
+            sleep 3
             curl localhost
