@@ -15,7 +15,7 @@ jobs:
             git pull
             docker build -t myimage .
             docker rm -f web
-            docker run -d -p 80:80 --name web myimage
+            docker run -d -p 80:80 --restart unless-stopped  --name web myimage
             
             sleep 3
             curl localhost
